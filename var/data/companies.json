@@ -784,7 +784,21 @@
     "html_url": "https://convertis.pl",
     "aliases": [
       "Convertis sp. z o.o."
-    ]
+    ],
+    "employees": {
+      "ktomasz-convertis": [
+        {
+          "startDate": "2025-10-02",
+          "endDate": ""
+        }
+      ],
+      "pawelk-convertis": [
+        {
+          "startDate": "2018-08-01",
+          "endDate": ""
+        }
+      ]
+    }
   },
   {
     "name":"Coquille Consulting",
