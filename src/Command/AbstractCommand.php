@@ -276,6 +276,7 @@ class AbstractCommand extends Command
         'tests' => [
             'ui-testing-library',
             'ga.tests.ui.pr',
+            'ui-tests-stats',
             'PSFunctionalTests',
         ],
         'blog' => [
